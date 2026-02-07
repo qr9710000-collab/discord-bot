@@ -1,0 +1,18 @@
+{
+  "name": "f2f-rp-ticket-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord pour la gestion des tickets F2F RP",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "F2F RP",
+  "license": "MIT"
+}
